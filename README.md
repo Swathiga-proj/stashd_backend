@@ -130,4 +130,4 @@ Activity lets owners edit or delete transactions. Members can change their own p
 
 ## Repository notes
 
-The root HTML files are the original mockups. The earlier FastAPI implementation and its tests remain under `app/` and `tests/` for reference. The current Django application uses `config/` and `ledger/`, with the React client under `web/`.
+The root HTML files are the original mockups. The Django application uses `config/` and `ledger/`, with the React client under `web/`.
